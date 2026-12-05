@@ -102,7 +102,7 @@ Para validar a robustez e os limites do projeto, foram feitos os seguintes teste
 ## 🙌 Agradecimentos
 
 - **Instrutor MSc Grimaldo Lopes (Udemy)** por plantar a sementinha desta automação de IA.
-- **ETEK Education** pela introdução a IA e maior dominínio no Claude.
+- **ETEK Academy** pela introdução a IA e maior dominínio no Claude.
 
 ---
 
